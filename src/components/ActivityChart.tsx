@@ -2,7 +2,7 @@
 
 import { useMemo } from 'react';
 import {
-    AreaChart,
+    ComposedChart,
     Area,
     Line,
     XAxis,
@@ -48,7 +48,7 @@ export function ActivityChart({ data, timeFilter }: ActivityChartProps) {
 
             <div className="h-[350px] w-full">
                 <ResponsiveContainer width="100%" height="100%">
-                    <AreaChart
+                    <ComposedChart
                         data={chartData}
                         margin={{
                             top: 10,
@@ -153,7 +153,7 @@ export function ActivityChart({ data, timeFilter }: ActivityChartProps) {
                             dot={false}
                             name="commits"
                         />
-                    </AreaChart>
+                    </ComposedChart>
                 </ResponsiveContainer>
             </div>
         </div>

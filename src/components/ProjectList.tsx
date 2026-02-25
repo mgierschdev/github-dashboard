@@ -20,7 +20,7 @@ export function ProjectList({ projects, selectedProjectPath, onSelectProject }: 
     }
 
     return (
-        <div className="glass-panel rounded-xl animate-fade-in stagger-4 w-full flex flex-col h-[400px]">
+        <div className="glass-panel rounded-xl animate-fade-in stagger-4 w-full flex flex-col h-[600px] lg:h-[800px]">
             <div className="p-6 pb-4 border-b border-white/5 flex flex-col md:flex-row md:items-center justify-between gap-4">
                 <div>
                     <h2 className="text-xl font-bold tracking-tight">Active Projects</h2>

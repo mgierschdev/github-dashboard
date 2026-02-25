@@ -83,7 +83,7 @@ export function LanguageChart({ languages }: LanguageChartProps) {
                                 boxShadow: '0 4px 20px rgba(0,0,0,0.5)'
                             }}
                             itemStyle={{ color: '#fafafa' }}
-                            formatter={(value: any) => [`${value} files modified`, undefined]}
+                            formatter={(value: any) => [`${Math.round(value / 30).toLocaleString()} lines`, undefined]}
                         />
                         <Legend
                             verticalAlign="bottom"

@@ -1,4 +1,4 @@
-require('dotenv').config({ path: '.env.local' });
+try { require('dotenv').config({ path: '.env.local' }); } catch (e) {}
 const fs = require('fs');
 
 async function main() {

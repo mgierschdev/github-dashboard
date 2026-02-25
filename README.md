@@ -18,6 +18,22 @@ Open [http://localhost:3000](http://localhost:3000) with your browser to see the
 
 You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
 
+### Running with Docker
+
+To make onboarding as easy as possible, the entire application (Next.js frontend and background sync worker) is bundled into a single Docker image.
+
+1. Ensure you have [Docker](https://docs.docker.com/get-docker/) installed.
+2. Build the Docker image:
+   ```bash
+   docker build -t github-dashboard .
+   ```
+3. Run the application, passing in your GitHub Personal Access Token (`GITHUB_PAT`):
+   ```bash
+   docker run -d -p 3000:3000 -e GITHUB_PAT=your_github_token_here --name github-dashboard github-dashboard
+   ```
+
+The application will be available at [http://localhost:3000](http://localhost:3000). To stop the container, run `docker stop github-dashboard`.
+
 This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
 
 ## Learn More
